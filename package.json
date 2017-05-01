@@ -4,14 +4,15 @@
   "description": "A simple Node.js tutorial to use the Mail API",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node init && node index.js"
   },
   "keywords": [
     "outlook",
     "microsoft"
   ],
   "dependencies": {
-    "node-outlook": "^1.1.6",
+    "@microsoft/microsoft-graph-client": "^0.4.0",
+    "es6-promise": "^4.1.0",
     "simple-oauth2": "^1.0.1"
   }
 }
